@@ -1,0 +1,131 @@
+/* Page */
+.editbookmark-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f3f6fb 0%, #e9eef6 100%);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: #111827;
+  color: #fff;
+}
+
+.navbar-logo {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.logout-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+/* Center area */
+.editbookmark-container {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+/* Card */
+.editbookmark-card {
+  background: #ffffff;
+  padding: 36px 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e6ebf2;
+}
+
+/* Title */
+.editbookmark-card h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Labels */
+.editbookmark-card label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+}
+
+/* Inputs */
+.editbookmark-card input {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 6px;
+  border: 1px solid #d6dbe3;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.editbookmark-card input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+  outline: none;
+}
+
+/* Buttons row */
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+/* Update button */
+.update-btn {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.update-btn:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+/* Cancel button */
+.cancel-btn {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  border-radius: 6px;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
